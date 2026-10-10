@@ -1,0 +1,1 @@
+"# Mern-tech-Learn"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/sk86504485-code/Mern-tech-Learn.gitgit push -u origin main

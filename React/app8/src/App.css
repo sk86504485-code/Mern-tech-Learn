@@ -1,0 +1,40 @@
+.cart-conteaner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.cart{
+    width: 300px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+.cart>img{
+    width: 80%;
+    padding: 10px 20px;
+    height: 200px;
+
+}
+.cart-body{
+    margin: 10px 20px;
+}
+.cart-body>h4{
+    color: green;
+    font-size: 25px ;
+    font-weight: 700;
+}
+.cart-body>button{
+   background-color: aqua;
+   padding: 5px 10px;
+   border: 1px solid gray;
+   border-radius: 4px;
+   font-size: 20px;
+   width: 100%;
+
+   &:hover{
+    background-color: green;
+   }
+}
