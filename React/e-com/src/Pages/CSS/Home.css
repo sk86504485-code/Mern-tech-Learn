@@ -1,0 +1,54 @@
+hero-container{
+    height: 100px ;
+    width: 100%;
+    position: relative;
+
+    margin: 0px 40px;
+}
+.hero-section-image{
+    height: 250px;
+    width: 100%;
+    padding: 0px 40px;
+ object-fit:100% 100%;
+ z-index: 1;
+}
+.hero-container>p{
+    position: absolute;
+    top: 200px;
+    left: 50px;
+    z-index: 5;
+    font-size: 30px;
+    padding: 0px 10px;
+    width: 30%;
+    
+}
+.hero-container>button{
+    top: 280px;
+     position: absolute;
+    left: 50px;
+    z-index: 5;
+    padding: 7px 10px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    background-color: green;
+    margin: 0px 30px;
+    color: white;
+    font-size: 18px;
+
+}
+.products-container{
+    padding: 10px 30px;
+}
+.product-title{
+    font-size: 25px;
+    padding: 5px 20px;
+    margin-bottom: 30px;
+}
+.products-outer{
+    display: flex;
+    align-self: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}

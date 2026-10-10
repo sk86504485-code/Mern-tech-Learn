@@ -1,0 +1,56 @@
+.product-outer{
+    width: 250px;
+    padding: 10px;
+    border: 1px solid rgb(223, 217, 217);
+    border-radius: 5px;
+    transition: all 2s ease;
+    &:hover{
+        transform: scale(1.02);
+        box-shadow: 5px 5px 10px rgb(54, 54, 54);
+    }
+}
+.image-outer{
+    position: relative;
+    padding: 0px 30px;
+}
+.image-outer>img{
+    width: 100%;
+    height: 250px;
+    background-color: gray;
+}
+.image-outer>button{
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 50%;
+    position: absolute;
+    border: none;
+
+    background-color: rgb(245, 245, 227);
+}
+.product-outer>h4{
+    margin-top: 20px;
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     padding-right: 10px;
+     font-size: 22px;
+     font-weight: 700;
+}
+.product-outer>p{
+    font-size: 14px;
+    color: rgb(94, 92, 92);
+    font-weight: 500;
+    margin-top: 8px;
+    margin-bottom: 10px;
+
+}
+.product-outer>button{
+    border: 1px solid grey;
+    padding: 8px 20px;
+    font-size: 17px;
+    border-radius: 20px;
+    cursor: pointer;
+    &:hover{
+        background-color: rgb(27, 199, 27);
+    }
+}
