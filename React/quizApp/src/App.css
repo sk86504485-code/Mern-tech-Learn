@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 5px  gray;
+}
+.container>h1{
+    text-align: center;
+    margin-bottom: 30px;
+    color: royalblue;
+
+}
+.top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    font-weight: bold;
+}
+.container>h2{
+    font-size: 22px;
+    margin: 25px 0;
+}
+.opstion{
+ 
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 7px;
+    margin: 20px 0;
+    border: 1px solid lightgray;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.opstion:has(input:checked){
+    background-color: lightblue;
+    border: royalblue;
+}
+.opstion>input{
+    color: green;
+}
+.opstion>span{
+    background-color: transparent;
+}
+   
+
+.button{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px;
+    gap: 20px;
+}
+.button>button{
+    cursor: pointer;
+    padding: 10px 15px;
+    border: none;
+    background-color: green;
+    border-radius: 7px;
+    color: white;
+    font-size: 18px;
+}
+.button>button:disabled{
+    background-color: lightgray;
+    cursor: not-allowed;
+}
+.result{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 20px;
+}
+.result>h1,p{
+    font-size: 20px;
+    margin-top: 20px;
+}
+.result>button{
+    padding: 10px 20px;
+    border: none;
+    background-color: blue;
+    margin: 20px 0;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+}
+.result>h1{
+    color: rgb(18, 228, 18);
+    font-size: 30px;
+}
+.result>p{
+    font-size: 14px;
+}
+.result>h2{
+    font-size: 20px;
+}

@@ -1,0 +1,115 @@
+.Idcart-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  height: 100vh;
+  width: 100vh;
+
+}
+.form-box{
+  width: 300px;
+  border: 1px solid gray;
+  border-radius: 10px;
+ 
+  padding: 10px;
+}
+.form-box>h2{
+  padding: 10px 0;
+  text-align: center;
+
+}
+.form-box>input{
+  margin: 5px 0;
+  padding: 8px 10px;
+  font-size: 18px;
+  border-radius: 5px;
+  outline: none;
+  border: 1px solid #ccc;
+  width: 90%;
+
+}
+.form-box>button{
+  width: 97%;
+  padding: 8px 10px;
+  font-size: 18px;
+   border-radius: 5px;
+   border: none;
+   background:linear-gradient(45deg ,rgb(150, 81, 81),rgb(115, 115, 172),rgb(90, 175, 90));
+ margin: 10px 0;
+}
+.Id-cart{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+.company{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.companylogo{
+  width: 100%;
+  height: 70px;
+  object-fit: contain;
+
+}
+.company>p{
+  text-align: center;
+  font-size: 14px;
+  font-weight: 800;
+  width: 100%;
+  margin-bottom: 10px;
+
+}
+.employeephoto{
+height: 120px;
+width: 120px;
+border:2px dotted #a5a4a4;
+border-radius: 8px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: grey;
+font-size: 18px;
+}
+.company>h3{
+  font-size: 30px;
+  line-height: 10px;
+  font-family: "Pinyon Script", cursive;
+}
+.details{
+  width: 100%;
+  line-height: 6px;
+}
+.details>p>span{
+  font-size: 17px;
+  font-weight: 700;
+}
+.footer{
+  line-height: 6px;
+ 
+}
+@media print{
+  body{
+    background-color: white;
+
+  }
+  body *{
+    visibility: hidden;
+  }
+  #id-cart,#id-cart *{
+    visibility: visible;
+  }
+  #id-cart{
+    position: absolute;
+    top: 25%;
+    left: 25%;
+  }
+}

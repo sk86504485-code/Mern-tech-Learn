@@ -1,0 +1,57 @@
+.footer-outer{
+    width: 100%;
+    padding: 80px;
+    
+    background-color: rgb(187, 235, 156);
+}
+.footer-top{
+    margin: 50px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.footer-gallary>ul,.footer-markets>ul,.footer-magazine>ul{
+    list-style: none;
+}
+.footer-gallary>ul>li,.footer-markets>ul>li,.footer-magazine>ul>li{
+    padding: 5px 0;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    &:hover{
+        color: red;
+    }
+    &:visited{
+        color: blueviolet;
+    }
+
+}
+.footer-gallary>h2,.footer-markets>h2,.footer-magazine>h2{
+    margin-bottom: 20px;
+    font-size: 25px;
+
+}
+.footer-markets>ul>li>a,.footer-magazine>ul>li>a{
+    text-decoration: none;
+    color: black;
+    &:hover{
+        color: red;
+    }
+}
+.footer-subscribe{
+    width: 300px;
+    padding: 0 20px;
+
+}
+.footer-subscribe>h4{
+    font-size: 16px;
+    font-weight: 600;
+    padding-bottom: 10px;
+    
+}
+.footer-subscribe>input{
+    padding:  10px  10px;
+    font-size: 20px;
+    font-weight: 700;
+    outline:none;
+}
