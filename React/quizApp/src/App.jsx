@@ -216,6 +216,7 @@ function restartQuiz(){
             <p>{}Correct Answer : {score}</p>
             <button onClick={restartQuiz}>Try Again</button>
                 </div>
+            
             )
         }
     </div>

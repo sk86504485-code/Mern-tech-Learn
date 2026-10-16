@@ -1,0 +1,235 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Inter',sans-serif;
+    
+}
+a{
+    text-decoration: none;
+}
+
+/* main css*/
+.login-container{
+    min-width: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+  background-color: #f1f5f9;
+
+}
+.login-card{
+    width: 100%;
+    max-width: 1050px;
+    min-height: 630px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow:  0 20px 60px rgba(12 ,23,42,.12);
+}
+.login-left{
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #1e293B;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+.login-left::before{
+    content: "";
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    border-radius: 50%;
+    background: rgba(37,98,245,0.23);
+    overflow: hidden;
+}
+.login-left::after{
+     content: "";
+    width: 300px;
+    height: 300px;
+   top: 500px;
+    position: absolute;
+    right: 300px;
+    border-radius: 50%;
+    background-color: rgba(37,99,235,.22);
+    overflow: hidden;
+
+}
+
+.brand,.welcome,.left-footer{
+
+ position: relative;
+ z-index: 1;
+
+}
+.brand{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.brand-icon{
+    width:  42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #2563Eb;
+    font-size: 23px;
+    font-weight: 500;
+
+}
+.brandh>h2{
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -.8px;
+}
+.brand>h2>span{
+    color: #2563Eb;
+    font-weight: 600;
+}
+.welcome{
+    margin: 40px 0;
+}
+
+.welcome>h1{
+    font-size: 30px;
+    letter-spacing:-1.4px;
+    line-height: 1.25;
+    padding-top: 10px;
+}
+.welcome>P{
+    max-width: 360px;
+    margin-top: 20px;
+    color: #CBD5E1;
+    font-size: 13px;
+    line-height: 1.9;
+}
+.welcome>span{
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: rgba(37,98,245,0.23);
+    color: #9ca6e0;
+    font-size: 15px;
+    letter-spacing: -.1.9px;
+    margin-bottom: 50px;
+}
+.feature{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 30px;
+}
+.feature>div{
+display: flex;
+color: #e2e4e4;
+
+
+}
+.left-footer{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.left-footer>span{
+    font-size: 18px;
+}
+.login-right{
+ 
+    padding: 50px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+}
+.form-heading{
+    margin-bottom: 30px;
+}
+.form-heading>span{
+ display: inline-block;
+ padding: 7px 10px;
+ border-radius: 8px;
+ background-color: #DBEAFE;
+ color:#1d4eda ;
+ font-size: 10px;
+ font-weight: 700;
+ letter-spacing: 1.5px;
+}
+.form-heading>h2{
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-top: 20px;
+}
+.form-heading>p{
+    color: #475560;
+    font-size: 13px;
+    margin-top: 7px;
+    letter-spacing: 1.7px;
+}
+.form-box{
+    width: 100%;
+}
+
+.form-group{
+    margin-bottom: 22px;
+}
+.form-group>label{
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 600;
+}
+.input-box{
+    width: 100%;
+    height: 52px;
+    display: flex;
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+    align-items: center;
+    gap: 20px;
+    transition: .25s;
+    
+    background-color: #f8fafc;
+}
+.input-box:focus-within{
+    border-color: #2563EB;
+    box-shadow: 0 0 0 4px rgba(37 ,99,237, 0.22);
+}
+.input-box>input{
+    width: 100%;
+    height: 100%;
+    padding: 0 10px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+}
+.login-btn{
+    width: 100%;
+    min-height: 52px;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: #1d4eda;
+    color: white;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    &:hover{
+        opacity: .4;
+    }
+}
