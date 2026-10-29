@@ -1,0 +1,222 @@
+[
+  {
+    "ID": 1,
+    "name": "Rahul Sharma",
+    "email": "rahul.sharma@example.com",
+    "phone": "+91-9000000001",
+    "role": "admin",
+    "status": "active",
+    "joinedDate": "2026-09-01",
+    "city": "Kanpur",
+    "avatar": "https://i.pravatar.cc/150?img=12"
+  },
+  {
+    "ID": 2,
+    "name": "Priya Verma",
+    "email": "priya.verma@example.com",
+    "phone": "+91-9000000002",
+    "role": "customer",
+    "status": "active",
+    "joinedDate": "2026-09-03",
+    "city": "Lucknow",
+    "avatar": "https://i.pravatar.cc/150?img=47"
+  },
+  {
+    "ID": 3,
+    "name": "Amit Kumar",
+    "email": "amit.kumar@example.com",
+    "phone": "+91-9000000003",
+    "role": "customer",
+    "status": "active",
+    "joinedDate": "2026-09-05",
+    "city": "Delhi",
+    "avatar": "https://i.pravatar.cc/150?img=11"
+  },
+  {
+    "ID": 4,
+    "name": "Neha Singh",
+    "email": "neha.singh@example.com",
+    "phone": "+91-9000000004",
+    "role": "customer",
+    "status": "blocked",
+    "joinedDate": "2026-09-06",
+    "city": "Agra",
+    "avatar": "https://i.pravatar.cc/150?img=44"
+  },
+  {
+    "ID": 5,
+    "name": "Vikash Yadav",
+    "email": "vikash.yadav@example.com",
+    "phone": "+91-9000000005",
+    "role": "shopkeeper",
+    "status": "active",
+    "joinedDate": "2026-09-07",
+    "city": "Kanpur",
+    "avatar": "https://i.pravatar.cc/150?img=13"
+  },
+  {
+    "ID": 6,
+    "name": "Anjali Gupta",
+    "email": "anjali.gupta@example.com",
+    "phone": "+91-9000000006",
+    "role": "customer",
+    "status": "active",
+    "joinedDate": "2026-09-08",
+    "city": "Jaipur",
+    "avatar": "https://i.pravatar.cc/150?img=45"
+  },
+  {
+    "ID": 7,
+    "name": "Rohit Mishra",
+    "email": "rohit.mishra@example.com",
+    "phone": "+91-9000000007",
+    "role": "shopkeeper",
+    "status": "pending",
+    "joinedDate": "2026-09-09",
+    "city": "Prayagraj",
+    "avatar": "https://i.pravatar.cc/150?img=14"
+  },
+  {
+    "ID": 8,
+    "name": "Pooja Patel",
+    "email": "pooja.patel@example.com",
+    "phone": "+91-9000000008",
+    "role": "customer",
+    "status": "active",
+    "joinedDate": "2026-09-10",
+    "city": "Ahmedabad",
+    "avatar": "https://i.pravatar.cc/150?img=48"
+  },
+  {
+    "ID": 9,
+    "name": "Sandeep Singh",
+    "email": "sandeep.singh@example.com",
+    "phone": "+91-9000000009",
+    "role": "customer",
+    "status": "blocked",
+    "joinedDate": "2026-09-11",
+    "city": "Varanasi",
+    "avatar": "https://i.pravatar.cc/150?img=15"
+  },
+  {
+    "ID": 10,
+    "name": "Kavita Sharma",
+    "email": "kavita.sharma@example.com",
+    "phone": "+91-9000000010",
+    "role": "shopkeeper",
+    "status": "active",
+    "joinedDate": "2026-09-12",
+    "city": "Lucknow",
+    "avatar": "https://i.pravatar.cc/150?img=49"
+  },
+  {
+    "ID": 11,
+    "name": "Arjun Verma",
+    "email": "arjun.verma@example.com",
+    "phone": "+91-9000000011",
+    "role": "customer",
+    "status": "active",
+    "joinedDate": "2026-09-13",
+    "city": "Kanpur",
+    "avatar": "https://i.pravatar.cc/150?img=16"
+  },
+  {
+    "ID": 12,
+    "name": "Simran Kaur",
+    "email": "simran.kaur@example.com",
+    "phone": "+91-9000000012",
+    "role": "customer",
+    "status": "pending",
+    "joinedDate": "2026-09-14",
+    "city": "Chandigarh",
+    "avatar": "https://i.pravatar.cc/150?img=46"
+  },
+  {
+    "ID": 13,
+    "name": "Deepak Gupta",
+    "email": "deepak.gupta@example.com",
+    "phone": "+91-9000000013",
+    "role": "shopkeeper",
+    "status": "active",
+    "joinedDate": "2026-09-15",
+    "city": "Agra",
+    "avatar": "https://i.pravatar.cc/150?img=17"
+  },
+  {
+    "ID": 14,
+    "name": "Riya Singh",
+    "email": "riya.singh@example.com",
+    "phone": "+91-9000000014",
+    "role": "customer",
+    "status": "active",
+    "joinedDate": "2026-09-16",
+    "city": "Delhi",
+    "avatar": "https://i.pravatar.cc/150?img=50"
+  },
+  {
+    "ID": 15,
+    "name": "Mohit Yadav",
+    "email": "mohit.yadav@example.com",
+    "phone": "+91-9000000015",
+    "role": "shopkeeper",
+    "status": "blocked",
+    "joinedDate": "2026-09-17",
+    "city": "Etah",
+    "avatar": "https://i.pravatar.cc/150?img=18"
+  },
+  {
+    "ID": 16,
+    "name": "Sneha Mishra",
+    "email": "sneha.mishra@example.com",
+    "phone": "+91-9000000016",
+    "role": "customer",
+    "status": "active",
+    "joinedDate": "2026-09-18",
+    "city": "Prayagraj",
+    "avatar": "https://i.pravatar.cc/150?img=41"
+  },
+  {
+    "ID": 17,
+    "name": "Karan Patel",
+    "email": "karan.patel@example.com",
+    "phone": "+91-9000000017",
+    "role": "customer",
+    "status": "pending",
+    "joinedDate": "2026-09-19",
+    "city": "Ahmedabad",
+    "avatar": "https://i.pravatar.cc/150?img=19"
+  },
+  {
+    "ID": 18,
+    "name": "Nisha Kumari",
+    "email": "nisha.kumari@example.com",
+    "phone": "+91-9000000018",
+    "role": "customer",
+    "status": "active",
+    "joinedDate": "2026-09-20",
+    "city": "Jaipur",
+    "avatar": "https://i.pravatar.cc/150?img=42"
+  },
+  {
+    "ID": 19,
+    "name": "Varun Saxena",
+    "email": "varun.saxena@example.com",
+    "phone": "+91-9000000019",
+    "role": "shopkeeper",
+    "status": "active",
+    "joinedDate": "2026-09-21",
+    "city": "Kanpur",
+    "avatar": "https://i.pravatar.cc/150?img=20"
+  },
+  {
+    "ID": 20,
+    "name": "Meera Joshi",
+    "email": "meera.joshi@example.com",
+    "phone": "+91-9000000020",
+    "role": "customer",
+    "status": "active",
+    "joinedDate": "2026-09-22",
+    "city": "Lucknow",
+    "avatar": "https://i.pravatar.cc/150?img=43"
+  }
+]

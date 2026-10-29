@@ -1,0 +1,40 @@
+.order-header{
+    height: 70px;
+    width:100%;
+    background-color:white;
+    padding: 0px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:30px;
+   
+}
+.order-search{
+    height:40px;
+    width: 400px;
+    border-radius: 9px;
+   padding: 0px 10px;
+   display:flex;
+   align-items: center;
+   gap:10px;
+   
+}
+.order-search>input{
+    height:100%;
+    width:80%;
+    padding: 0px 10px;
+    border-radius: 9px;
+    border: 1px solid #0e0d0d;
+     outline: none;
+}
+.order-search>button{
+    height:100%;
+    width:20%;
+    border-radius: 9px;
+    border:none;
+    background-color:#0829e4;
+    color:white;
+    cursor:pointer;
+    opacity:0.8;
+}
+

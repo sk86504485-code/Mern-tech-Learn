@@ -1,0 +1,182 @@
+[
+  {
+    "ID": 101,
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 19.98,
+    "stock": 50,
+    "description": "Ergonomic wireless mouse",
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=500"
+  },
+  {
+    "ID": 102,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 49.99,
+    "stock": 30,
+    "description": "RGB mechanical keyboard",
+    "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=500"
+  },
+  {
+    "ID": 103,
+    "name": "USB-C Cable",
+    "category": "Accessories",
+    "price": 29.99,
+    "stock": 100,
+    "description": "Fast charging USB-C cable",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500"
+  },
+  {
+    "ID": 104,
+    "name": "Notebook",
+    "category": "Stationery",
+    "price": 15.00,
+    "stock": 200,
+    "description": "A5 ruled notebook",
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=500"
+  },
+  {
+    "ID": 105,
+    "name": "Bluetooth Headphones",
+    "category": "Electronics",
+    "price": 79.99,
+    "stock": 25,
+    "description": "Wireless over-ear headphones",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+  },
+  {
+    "ID": 106,
+    "name": "Computer Monitor",
+    "category": "Electronics",
+    "price": 89.50,
+    "stock": 15,
+    "description": "Full HD computer monitor",
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500"
+  },
+  {
+    "ID": 107,
+    "name": "Laptop Stand",
+    "category": "Accessories",
+    "price": 39.95,
+    "stock": 40,
+    "description": "Adjustable laptop stand",
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500"
+  },
+  {
+    "ID": 108,
+    "name": "Desk Organizer",
+    "category": "Stationery",
+    "price": 24.50,
+    "stock": 60,
+    "description": "Multi-compartment desk organizer",
+    "image": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=500"
+  },
+  {
+    "ID": 109,
+    "name": "Power Bank",
+    "category": "Electronics",
+    "price": 59.00,
+    "stock": 35,
+    "description": "10000mAh portable power bank",
+    "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=500"
+  },
+  {
+    "ID": 110,
+    "name": "USB Flash Drive",
+    "category": "Storage",
+    "price": 12.99,
+    "stock": 80,
+    "description": "64GB USB flash drive",
+    "image": "https://images.unsplash.com/photo-1531492746076-161ca9bcad58?w=500"
+  },
+  {
+    "ID": 111,
+    "name": "Laptop Backpack",
+    "category": "Bags",
+    "price": 44.99,
+    "stock": 20,
+    "description": "Water-resistant laptop backpack",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"
+  },
+  {
+    "ID": 112,
+    "name": "Webcam",
+    "category": "Electronics",
+    "price": 34.99,
+    "stock": 45,
+    "description": "1080p USB webcam",
+    "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=500"
+  },
+  {
+    "ID": 113,
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "price": 54.99,
+    "stock": 30,
+    "description": "Compact wireless earbuds",
+    "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=500"
+  },
+  {
+    "ID": 114,
+    "name": "Smartphone Holder",
+    "category": "Accessories",
+    "price": 9.99,
+    "stock": 100,
+    "description": "Adjustable mobile phone holder",
+    "image": "https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?w=500"
+  },
+  {
+    "ID": 115,
+    "name": "Water Bottle",
+    "category": "Lifestyle",
+    "price": 14.99,
+    "stock": 70,
+    "description": "Reusable water bottle",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500"
+  },
+  {
+    "ID": 116,
+    "name": "LED Desk Lamp",
+    "category": "Home",
+    "price": 27.99,
+    "stock": 25,
+    "description": "Adjustable LED study lamp",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500"
+  },
+  {
+    "ID": 117,
+    "name": "Gaming Mouse Pad",
+    "category": "Accessories",
+    "price": 18.99,
+    "stock": 55,
+    "description": "Large non-slip mouse pad",
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=500"
+  },
+  {
+    "ID": 118,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 42.99,
+    "stock": 18,
+    "description": "Portable Bluetooth speaker",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500"
+  },
+  {
+    "ID": 119,
+    "name": "Portable SSD",
+    "category": "Storage",
+    "price": 99.99,
+    "stock": 12,
+    "description": "500GB portable solid state drive",
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=500"
+  },
+  {
+    "ID": 120,
+    "name": "HDMI Cable",
+    "category": "Accessories",
+    "price": 11.99,
+    "stock": 90,
+    "description": "High-speed HDMI cable",
+    "image": "https://images.unsplash.com/photo-1612837017391-7e3c7e7b7b7b?w=500"
+  }
+]

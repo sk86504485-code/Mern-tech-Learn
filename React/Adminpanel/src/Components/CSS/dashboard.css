@@ -1,0 +1,151 @@
+.dashboardlayout-container{
+    width: 100%;
+    height: auto;
+   height: 100vh;
+   overflow: hidden;
+   display: flex;
+}
+.sidebar{
+    height: 100vh;
+    width: 270px;
+    overflow: hidden;
+    position: relative;
+    
+   
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 60px;
+    background-color:white;
+    border-right: 1px solid #221f1f;
+    border-bottom: 1px solid #221f1f;
+}
+.logo>span{
+    padding: 10px;
+    border-radius: 8px;
+    background-color: rgb(241, 93, 7);
+    color: #ffff;
+    font-weight: 600;
+}
+.sidebar-link{
+      height: 100vh;
+    background-color: #221f1f;
+
+     padding: 10px;
+}
+.sidebar-link>ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: start;
+    justify-content: center;
+    width: 100%;
+    padding-top: 20px;
+    
+    padding-right: 8px;
+    
+
+}
+
+.sidebar-link>ul>a{
+    text-decoration: none;
+  color: #dad5d5;
+  padding: 10px 0;
+  width: 100%;
+  padding: 5px 30px;
+}
+.navlink{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px;
+    border-radius: 5px;
+    color: black;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+   
+    cursor: pointer;
+}
+.active{
+    padding: 10px 15px;
+    background-color: green;
+    border-radius:8px ;
+    width:100%;
+    
+    
+}
+.logo>h1{
+    font-size: 25px;
+
+}
+.dashboard-logout{
+   position: absolute;
+   bottom: 20px;
+   left: 0px;
+   width: 100%;
+   padding: 0 20px;
+
+ }
+ .dashboard-logout>button{
+   width: 100%;
+   height: 40px;
+   cursor: pointer;
+   background-color: #f13b04;
+   border: none;
+   color: white;
+   font-size: 20px;
+   font-weight: 600;
+   border-radius: 10px;
+
+ }
+.main{
+    flex: 1;
+    width: 100%;
+    height: 100vh;
+    background-color: blue;
+    
+}
+.header{
+    height: 60px;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 5px 20px rgba(37,99,237,.03);
+    display: flex;
+    align-items: center;
+    padding: 0px 20px;
+    justify-content: space-between;
+}
+.contant{
+    height: 100%;
+    width: 100%;
+    background-color: #dad5d5;
+    overflow-y: auto;
+}
+.admin-abtar{
+
+    height: 40px;
+    width: 150px;
+    background-color: #a3a5a3;
+    border-radius:7px;
+    box-shadow: 0 5px 20px rgba(37,99,237,.03);
+    display: flex;
+    align-items: center;    
+    font-size: 20px;
+    justify-content: center;    
+    gap: 10px;
+
+
+}
+.admin-abtar>h1{
+    font-size: 33px;
+}
+.admin-abtar>p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top:10px;
+}

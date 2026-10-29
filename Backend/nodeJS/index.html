@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background: #ffffff;
+        color: #17211b;
+        line-height: 1.6;
+      }
+
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 8%;
+        background: #ffffff;
+        box-shadow: 0 2px 12px #0000000d;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+
+      .logo {
+        color: #15803d;
+        text-decoration: none;
+        font-size: 25px;
+        font-weight: bold;
+      }
+
+      .navbar {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+      }
+
+      .nav-link {
+        text-decoration: none;
+        color: #26352c;
+        font-weight: 600;
+        transition: 0.3s;
+      }
+
+      .nav-link:hover,
+      .nav-link.active {
+        color: #16a34a;
+      }
+
+      .menu-btn {
+        display: none;
+        background: none;
+        border: none;
+        font-size: 26px;
+        cursor: pointer;
+      }
+
+      .hero {
+        text-align: center;
+        padding: 100px 20px;
+        background: #f0fdf4;
+      }
+
+      .tag {
+        display: inline-block;
+        background: #dcfce7;
+        color: #15803d;
+        padding: 6px 15px;
+        border-radius: 30px;
+        font-size: 14px;
+      }
+
+      .hero h1 {
+        font-size: clamp(32px, 5vw, 52px);
+        margin: 20px 0 10px;
+      }
+
+      .hero h1 span,
+      .info-section h2 span {
+        color: #16a34a;
+      }
+
+      .hero p {
+        color: #647067;
+        max-width: 550px;
+        margin: 0 auto 28px;
+      }
+
+      .btn {
+        display: inline-block;
+        background: #16a34a;
+        color: white;
+        padding: 12px 24px;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: #166534;
+        transform: translateY(-2px);
+      }
+
+      .info-section {
+        padding: 65px 8%;
+        text-align: center;
+      }
+
+      .info-section h2 {
+        font-size: 32px;
+        margin-bottom: 12px;
+      }
+
+      .info-section > p {
+        max-width: 650px;
+        margin: auto;
+        color: #647067;
+      }
+
+      .content-section {
+        background: #f8faf8;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+        margin-top: 30px;
+      }
+
+      .card {
+        padding: 28px 20px;
+        background: white;
+        border: 1px solid #e5eee7;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px #00000008;
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 22px #00000010;
+      }
+
+      .card h3 {
+        color: #15803d;
+        margin-bottom: 8px;
+      }
+
+      .card p {
+        color: #647067;
+      }
+
+      footer {
+        text-align: center;
+        padding: 22px;
+        background: #166534;
+        color: white;
+      }
+
+      /* Mobile responsive */
+      @media (max-width: 650px) {
+        .header {
+          padding: 15px 5%;
+          flex-wrap: wrap;
+        }
+
+        .menu-btn {
+          display: block;
+        }
+
+        .navbar {
+          display: none;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 0;
+          width: 100%;
+          padding-top: 12px;
+        }
+
+        .navbar.show {
+          display: flex;
+        }
+
+        .nav-link {
+          padding: 12px 5px;
+        }
+
+        .hero {
+          padding: 70px 20px;
+        }
+
+        .info-section {
+          padding: 45px 5%;
+        }
+
+        .cards {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <a href="/" class="logo">MyWebsite</a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <nav class="navbar" id="navbar">
+        <a href="/" class="nav-link active">Home</a>
+        <a href="/about" class="nav-link">About</a>
+        <a href="/content" class="nav-link">Content</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <span class="tag">Welcome to My Website</span>
+        <h1>Build Something <span>Great</span></h1>
+        <p>
+          A modern and responsive website built with HTML, CSS and JavaScript.
+        </p>
+
+        <a href="/content" class="btn">Explore Content →</a>
+      </section>
+
+      <section class="info-section" id="about">
+        <h2>About <span>Us</span></h2>
+        <p>
+          We create simple, beautiful and user-friendly web experiences using
+          modern web technologies.
+        </p>
+      </section>
+
+      <section class="info-section content-section" id="content">
+        <h2>Our <span>Content</span></h2>
+
+        <div class="cards">
+          <article class="card">
+            <h3>HTML</h3>
+            <p>Learn the structure of web pages.</p>
+          </article>
+
+          <article class="card">
+            <h3>CSS</h3>
+            <p>Design beautiful and responsive websites.</p>
+          </article>
+
+          <article class="card">
+            <h3>JavaScript</h3>
+            <p>Add interaction to your website.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 MyWebsite. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

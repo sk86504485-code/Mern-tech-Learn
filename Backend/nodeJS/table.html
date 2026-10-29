@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <table border="1" cellspacing="0" cellpadding="10" width="400px" >
+        <thead>
+            <tr>
+                <th width="50px">Sr no</th>
+                <th width="100px">Name</th>
+                <th>Email</th>
+                <th>Password</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="tableData">
+
+        </tbody>
+    </table>
+<br><br><br><br><br>
+    <form action="" id="updateForm">
+
+        <input type="text" id="oldEmail"> <br><br>
+        <input type="text" id="name" placeholder="Enter name"><br><br>
+        <input type="text" id="email" placeholder="Enter your Email"><br><br>
+        <input type="text" id="password" placeholder="Enter new password"> <br><br>
+        <button type="submit">Update</button>
+    </form>
+    <script>
+        let user =[];
+        function loadData(){
+             fetch('http://localhost:3000/get-data')
+            .then((res)=>res.json())
+            .then((data)=>{
+                let rows=""
+               user=data;
+                data.forEach((s,i) => {
+                    rows+=`
+                    <tr>
+                        <td> ${i+1}</td>
+                        <td> ${s.name}</td>
+                        <td> ${s.email}</td>
+                        <td> ${s.password}</td>
+                        <td>
+                            <button onclick=editdata(${i})>Edit</button>
+                            </td>
+                    </tr>
+                    `
+                    i++;
+                });
+                document.getElementById('tableData').innerHTML=rows
+            })
+        }
+        loadData();
+        function editdata(id){
+            document.getElementById('oldEmail').value=user[id].email
+            document.getElementById('name').value=user[id].name
+            document.getElementById('email').value=user[id].email
+            document.getElementById('password').value=user[id].password
+
+
+            document.getElementById("updateForm").addEventListener('submit', function (e){
+                e.preventDefault();
+                const data={
+                    oldEmail: document.getElementById("oldEmail").value,
+                    name: document.getElementById("name").value,
+                    email: document.getElementById("email").value,
+                    password : document.getElementById("password").value
+                }
+               fetch('http://localhost:3000/update',{
+                method:"PUT",
+                headers:{
+                    "Contant-Type":"application/json"
+                },
+                body:JSON.stringify(data)
+
+               }).then(res=>res.json())
+               .then(result=> alert(result.message))
+               loadData();
+               document.getElementById('updateForm').reset();
+            }).catch((err)=>console.log(err))
+        }
+    </script>
+    
+</body>
+</html>

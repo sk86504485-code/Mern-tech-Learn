@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+    div{
+        height: 400px;
+        width: 300px;
+        margin:  auto;
+        padding: 0px 20px;
+        
+    }
+    h1{
+        margin-top: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #f04410;
+    }
+    label{
+        width: 100%;
+        margin: 10px 0;
+
+    }
+    input{
+        width: 90%;
+        padding: 8px 10px;
+        margin-bottom: 20px;
+       
+    }
+    button{
+        width: 100%;
+        padding: 7px 13px;
+        background-color: #f04410;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 30px;
+        margin-top: 20px;
+        border-radius: 10px;
+        color: white;
+    }
+
+
+        </style>
+</head>
+<body>
+    <div>
+
+        <h1>Student Registration</h1>
+        <form action="./register" method="POST">
+            <label >Name</label>
+            <input type="text" name="name" placeholder="Enter your name"> <br>
+            <label>Email</label>
+            <input type="email" name="email" placeholder="Enter your email"> <br>
+            <label >Password</label>
+            <input type="password" name="password" placeholder="Create password"> <br>
+    
+            <button type="submit">Register</button>
+        </form>
+    </div>
+    
+</body>
+</html>
