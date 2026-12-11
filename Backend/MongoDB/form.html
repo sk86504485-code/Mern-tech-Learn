@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <form action="/register" method="post">
+        <input type="text" name="name" placeholder="Enter your name"> <br><br><br>
+        <input type="email" name="email" placeholder="Enter your email"> <br><br><br>
+        <input type="number" name="phone" placeholder="Enter your phone no"> <br><br><br>
+        <button type="submit">Submit</button>
+    </form> <br><br><br>
+    <table border="1" cellspacing="0" cellpadding="0" width="400px" >
+        <thead>
+            <tr>
+                <th>Sr No.</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Action</th>
+            </tr>
+            
+        </thead>
+        <tbody id="table"></tbody>
+    </table>
+ <script>
+     const showData= async()=>{
+        const res= await fetch('http://localhost:3000/students')
+        const data= await res.json()
+        
+        
+
+
+       let table= document.getElementById('table')
+        table.innerHTML=''
+       data.forEach((student,i)=>{
+        console.log(i);
+
+        table.innerHTML += `
+          <tr>
+            <td>${i+1}</td>
+            <td>${student.name}</td>
+            <td>${student.email}</td>
+            <td>${student.phone}</td>
+            <td>
+                <button onClick="DeleteData('${student._id}')">Delete</button> <br>
+                <button>Edit</button>
+                </td>
+         </tr>
+        
+        `
+       })
+     }
+     showData()
+     function  DeleteData(id){
+        if(confirm('Are you sure ?')){
+            fetch(`http://localhost:3000/delete`,{
+                method:'POST',
+                body:new URLSearchParams({id:id})
+            }).then(()=>{
+                showData()
+            })
+        }
+     }
+ </script>
+</body>
+</html>
