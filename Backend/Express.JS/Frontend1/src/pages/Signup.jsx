@@ -39,7 +39,7 @@ const Signup = () => {
                 data
             )
 
-            console.log(res.data)
+            console.log(res)
             alert('Account created successfully!')
 
             navigate('/login')

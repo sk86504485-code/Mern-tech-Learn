@@ -1,0 +1,160 @@
+
+.products-section {
+  padding: 40px 6%;
+  background: #f8fafc;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.products-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.section-tag {
+  color: #16a34a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.products-header h1 {
+  font-size: 32px;
+  color: #172033;
+  margin: 10px 0;
+}
+
+.products-header p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.product-count {
+  background: white;
+  padding: 10px 16px;
+  border-radius: 30px;
+  color: #475569;
+  font-size: 13px;
+  border: 1px solid #e2e8f0;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e9edf2;
+  transition: 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.product-image {
+  height: 230px;
+  position: relative;
+  background: #f1f5f9;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.06);
+}
+
+.image-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: white;
+  color: #16a34a;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.product-info {
+  padding: 18px;
+}
+
+.product-info h3 {
+  font-size: 16px;
+  color: #1e293b;
+  margin: 0 0 14px;
+  font-weight: 600;
+}
+
+.product-price span {
+  color: #15803d;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.view-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  border: none;
+  border-radius: 9px;
+  background: #166534;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.view-btn:hover {
+  background: #14532d;
+}
+
+.view-btn span {
+  margin-left: 5px;
+}
+
+@media (max-width: 600px) {
+  .products-section {
+    padding: 25px 15px;
+  }
+
+  .products-header h1 {
+    font-size: 24px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .product-image {
+    height: 150px;
+  }
+
+  .product-info {
+    padding: 12px;
+  }
+
+  .product-info h3 {
+    font-size: 14px;
+  }
+
+  .product-price span {
+    font-size: 18px;
+  }
+}

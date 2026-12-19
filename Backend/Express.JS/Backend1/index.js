@@ -8,6 +8,7 @@ const userRouter= require('./routes/userRoute')
 const productRouter=require('./routes/productRoute')
 const fileRouter=require('./routes/fileRoute')
 const cors= require('cors')
+app.use('/uploades', express.static('uploades'))
 
 app.use(cors())
 app.use('/api/user',userRouter)
