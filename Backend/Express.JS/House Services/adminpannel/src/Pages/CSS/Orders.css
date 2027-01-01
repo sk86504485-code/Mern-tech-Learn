@@ -1,0 +1,348 @@
+/* Orders Page */
+
+.orders-page {
+    min-height: 100vh;
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+/* Summary Cards */
+
+.order-card {
+    background: #ffffff;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+/* Search Box */
+
+.order-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.order-search input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+}
+
+/* Select */
+
+.order-select {
+    padding: 11px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    outline: none;
+}
+
+.order-select:focus {
+    border-color: #2563eb;
+}
+
+/* Table */
+
+.order-table-wrapper {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+.order-table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+.order-table th {
+    padding: 16px;
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.order-table td {
+    padding: 16px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.order-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* Status Badge */
+
+.order-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #f1f5f9;
+    color: #475569;
+    white-space: nowrap;
+}
+
+.order-badge.pending {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.order-badge.confirmed {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.order-badge.assigned {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+.order-badge.in-progress {
+    background: #cffafe;
+    color: #0e7490;
+}
+
+.order-badge.completed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.order-badge.cancelled {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+/* View Button */
+
+.order-view-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #eff6ff;
+    color: #2563eb;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.order-view-btn:hover {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+/* Bootstrap Modal */
+
+.service-order-modal {
+    z-index: 1060;
+}
+
+.service-order-modal .modal-content {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.service-order-modal .modal-body {
+    background: #f8fafc;
+    padding: 20px;
+}
+
+.service-order-modal .modal-title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Modal Banner */
+
+.order-modal-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    background: #eff6ff;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+/* Details Section */
+
+.order-section {
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.order-section h5 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.order-section h5 svg {
+    color: #2563eb;
+}
+
+.order-detail p {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 5px;
+}
+
+.order-detail strong {
+    font-size: 14px;
+    font-weight: 500;
+    color: #1e293b;
+    overflow-wrap: anywhere;
+}
+
+/* Order Tracking Timeline */
+
+.order-timeline {
+    padding: 5px 0;
+}
+
+.timeline-item {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    min-height: 75px;
+    color: #94a3b8;
+}
+
+.timeline-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: 11px;
+    top: 28px;
+    width: 2px;
+    height: calc(100% - 28px);
+    background: #e2e8f0;
+}
+
+.timeline-item.done::after {
+    background: #22c55e;
+}
+
+.timeline-item.active {
+    color: #16a34a;
+}
+
+.timeline-item:last-child {
+    min-height: 40px;
+}
+
+.timeline-icon {
+    position: relative;
+    font-size: 24px;
+    z-index: 1;
+}
+
+.timeline-item strong {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.timeline-item p {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 5px;
+}
+
+/* Modal Footer Buttons */
+
+.order-close-btn,
+.order-update-btn {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.order-close-btn {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.order-update-btn {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.order-update-btn:hover {
+    background: #1d4ed8;
+}
+
+.order-update-btn:disabled,
+.order-close-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Scrollbar */
+
+.service-order-modal .modal-body::-webkit-scrollbar {
+    width: 5px;
+}
+
+.service-order-modal .modal-body::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 576px) {
+
+    .order-card {
+        padding: 12px;
+    }
+
+    .order-table th,
+    .order-table td {
+        padding: 12px;
+    }
+
+    .order-section {
+        padding: 14px;
+    }
+
+    .service-order-modal .modal-body {
+        padding: 12px;
+    }
+
+    .order-search {
+        width: 100%;
+    }
+}

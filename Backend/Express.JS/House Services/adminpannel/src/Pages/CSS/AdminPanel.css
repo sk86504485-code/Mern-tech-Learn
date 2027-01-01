@@ -1,0 +1,36 @@
+.admin { min-height: 100vh; background: #f9fafb; color: #1f2937; font-family: system-ui, sans-serif; text-align: left; }
+.admin * { box-sizing: border-box; }
+.admin p { margin: 0; color: #4b5563; font-size: 14px; }
+
+.sidebar { position: fixed; top: 0; bottom: 0; left: 0; width: 240px; padding: 20px 16px; background: #065f46; color: #fff; z-index: 10; }
+.logo { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; font-size: 24px; font-weight: 700; }
+.logo-icon { display: flex; padding: 9px; border-radius: 12px; background: #fff; color: #065f46; }
+.nav { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px; border: 0; border-radius: 8px; background: none; color: #fff; font-size: 16px; cursor: pointer; }
+.nav:hover { background: #047857; }
+.nav.active { background: #fff; color: #065f46; font-weight: 700; }
+
+.content { margin-left: 240px; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 24px; background: #fff; border-bottom: 1px solid #e5e7eb; }
+.header input { flex: 1; max-width: 360px; padding: 10px 14px; border: 1px solid #d1d5db; border-radius: 8px; }
+.menu { display: none; border: 0; background: none; cursor: pointer; }
+
+.body { padding: 24px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin: 20px 0; }
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 18px; }
+.card h2 { margin: 6px 0 0; color: #065f46; font-size: 30px; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 14px 0; border-top: 1px solid #e5e7eb; }
+.time { width: 80px; color: #065f46; }
+.info { flex: 1; min-width: 150px; }
+.badge { padding: 4px 12px; border-radius: 99px; font-size: 14px; }
+.badge.pending { background: #fef3c7; color: #92400e; }
+.badge.assigned { background: #e0f2fe; color: #075985; }
+.badge.completed { background: #d1fae5; color: #065f46; }
+.action { width: 100px; padding: 10px; border: 0; border-radius: 8px; background: #065f46; color: #fff; cursor: pointer; }
+
+@media (max-width: 768px) {
+  .sidebar { transform: translateX(-100%); transition: transform 0.2s; top: 65px; }
+  .sidebar.open { transform: translateX(0); }
+  .content { margin-left: 0; }
+  .header { height: 65px; }
+  .menu { display: block; }
+}

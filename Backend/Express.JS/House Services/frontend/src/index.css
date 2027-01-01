@@ -1,0 +1,7 @@
+@import "tailwindcss";
+.card{
+    transition:  transform 2s ease;
+    &:hover{
+        transform: scale(1.02);
+    }
+}

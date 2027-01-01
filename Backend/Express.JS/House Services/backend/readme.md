@@ -1,0 +1,1 @@
+npm i express nodemon mongoose bcrypt jsonwebtoken cors dotenv

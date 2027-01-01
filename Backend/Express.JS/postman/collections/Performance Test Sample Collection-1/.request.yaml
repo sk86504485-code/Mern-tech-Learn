@@ -1,0 +1,12 @@
+$kind: http-request
+name: ""
+url: http://localhost:4000/api/review/update/6b3350c56cc8fb45f2578913
+method: POST
+body:
+  type: json
+  content: " {\r
+
+    \    \"status\":\"Approved\"\r
+
+    \ }"
+order: 1000

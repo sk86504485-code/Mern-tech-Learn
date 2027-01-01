@@ -1,0 +1,171 @@
+
+.services-page {
+  width: 100%;
+}
+
+.services-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.services-header h2 {
+  color: #172554;
+  font-size: 24px;
+}
+
+.services-header p {
+  color: #64748b;
+  margin-top: 7px;
+  font-size: 13px;
+}
+
+.add-service-btn {
+  background: #2563eb;
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.add-service-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Modal */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  z-index: 1000;
+}
+
+.service-modal {
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 15px 40px #0003;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 22px;
+}
+
+.modal-header h2 {
+  color: #172554;
+  font-size: 21px;
+}
+
+.modal-header p {
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.close-btn {
+  border: none;
+  background: #f1f5f9;
+  font-size: 25px;
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.service-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.service-modal label {
+  font-size: 13px;
+  color: #334155;
+  font-weight: 600;
+  margin-top: 7px;
+}
+
+.service-modal input,
+.service-modal textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  outline: none;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.service-modal input:focus,
+.service-modal textarea:focus {
+  border-color: #2563eb;
+}
+
+.service-modal textarea {
+  resize: vertical;
+}
+
+.image-preview img {
+  width: 120px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.cancel-btn,
+.save-btn {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.save-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 500px) {
+  .services-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .service-modal {
+    padding: 18px;
+  }
+}

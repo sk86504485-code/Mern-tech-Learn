@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+
+:root{
+    --btn-background:rgb(16, 226, 16)
+}

@@ -1,0 +1,274 @@
+
+.book-service-section {
+  padding: 65px 20px;
+  background: #f8faf8;
+  min-height: 100vh;
+}
+
+.book-service-container {
+  max-width: 850px;
+  margin: auto;
+}
+
+.book-service-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.book-service-tag {
+  display: inline-block;
+  background: #dcfce7;
+  color: #166534;
+  padding: 7px 16px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.book-service-heading h2 {
+  color: #17211b;
+  font-size: 32px;
+  margin: 15px 0 10px;
+}
+
+.book-service-heading p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.book-service-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.booking-card {
+  background: #fff;
+  border: 1px solid #e2e8e0;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.035);
+}
+
+.booking-card h3 {
+  color: #166534;
+  font-size: 19px;
+  margin: 0 0 8px;
+}
+
+.booking-card > p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #26352b;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 12px 13px;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+  color: #17211b;
+  transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.1);
+}
+
+.form-group input[readonly] {
+  background: #f1f5f9;
+  cursor: not-allowed;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.service-rate,
+.price-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 9px;
+  color: #166534;
+  margin-top: 10px;
+}
+
+.service-rate strong,
+.price-summary strong {
+  font-size: 17px;
+}
+
+.pricing-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+
+.pricing-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.pricing-option.active {
+  background: #f0fdf4;
+  border-color: #15803d;
+}
+
+.pricing-option input {
+  accent-color: #15803d;
+  margin-top: 10px;
+  width: 20px;
+}
+
+.pricing-option span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pricing-option strong {
+  color: #17211b;
+  font-size: 14px;
+}
+
+.pricing-option small {
+  color: #64748b;
+  line-height: 1.4;
+}
+
+.field-note {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.uploaded-files {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.uploaded-file {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: #f8fafc;
+  border-radius: 7px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.uploaded-file button {
+  border: none;
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.booking-summary {
+  background: #fafffb;
+  border-color: #bbf7d0;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 13px 0;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.summary-row span {
+  color: #64748b;
+}
+
+.summary-row strong {
+  color: #17211b;
+  text-align: right;
+}
+
+.book-service-btn {
+  width: 100%;
+  border: none;
+  border-radius: 9px;
+  background: #166534;
+  color: white;
+  padding: 15px;
+  margin-top: 18px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.book-service-btn:hover {
+  background: #14532d;
+}
+
+@media (max-width: 600px) {
+  .book-service-section {
+    padding: 40px 13px;
+  }
+
+  .book-service-heading h2 {
+    font-size: 25px;
+  }
+
+  .booking-card {
+    padding: 18px;
+  }
+
+  .form-grid,
+  .pricing-options {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-row {
+    font-size: 13px;
+  }
+}

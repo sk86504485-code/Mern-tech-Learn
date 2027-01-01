@@ -1,0 +1,290 @@
+
+.kam-login-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0fdf4, #f8fafc, #ecfdf5);
+  padding: 25px 6%;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.kam-login-page * {
+  box-sizing: border-box;
+}
+
+.kam-login-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.kam-login-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.kam-login-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.kam-login-brand h2 {
+  margin: 0;
+  color: #064e3b;
+  font-size: 23px;
+  font-weight: 750;
+}
+
+.kam-login-brand span {
+  color: #64748b;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.kam-portal-badge {
+  background: #d1fae5;
+  color: #065f46;
+  padding: 9px 16px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.kam-login-wrapper {
+  width: 100%;
+  max-width: 440px;
+  margin: auto;
+  padding: 35px 0;
+}
+
+.kam-login-icon {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: #d1fae5;
+  color: #065f46;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 18px;
+}
+
+.kam-login-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.kam-login-heading h1 {
+  font-size: 30px;
+  color: #111827;
+  margin: 0 0 10px;
+  font-weight: 750;
+}
+
+.kam-login-heading p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.kam-login-card {
+  background: #ffffff;
+  padding: 35px;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(6, 78, 59, 0.08);
+}
+
+.kam-form-group {
+  margin-bottom: 22px;
+}
+
+.kam-form-group label {
+  display: block;
+  font-size: 13px;
+  color: #374151;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.kam-input-box {
+  display: flex;
+  align-items: center;
+  height: 50px;
+  border: 1px solid #d1d5db;
+  border-radius: 9px;
+  padding: 0 13px;
+  transition: 0.2s ease;
+}
+
+.kam-input-box:focus-within {
+  border-color: #047857;
+  box-shadow: 0 0 0 3px rgba(4, 120, 87, 0.1);
+}
+
+.kam-input-icon {
+  color: #9ca3af;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+.kam-input-box input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #111827;
+  min-width: 0;
+}
+
+.kam-input-box input::placeholder {
+  color: #9ca3af;
+}
+
+.kam-password-toggle {
+  background: none;
+  border: none;
+  color: #047857;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.kam-login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 5px 0 25px;
+}
+
+.kam-remember {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #4b5563;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.kam-remember input {
+  accent-color: #065f46;
+}
+
+.kam-login-options a {
+  color: #047857;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.kam-login-options a:hover {
+  text-decoration: underline;
+}
+
+.kam-login-button {
+  width: 100%;
+  height: 50px;
+  background: #065f46;
+  color: #ffffff;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  transition: 0.25s ease;
+}
+
+.kam-login-button:hover {
+  background: #064e3b;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(6, 95, 70, 0.2);
+}
+
+.kam-login-button span {
+  font-size: 19px;
+}
+
+.kam-login-security {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 22px;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.kam-login-security span {
+  color: #059669;
+  font-weight: bold;
+}
+
+.kam-login-footer {
+  text-align: center;
+  margin-top: 28px;
+}
+
+.kam-login-footer p {
+  color: #6b7280;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.kam-login-footer div {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.kam-login-footer a,
+.kam-login-footer span {
+  color: #64748b;
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.kam-login-footer a:hover {
+  color: #065f46;
+}
+
+@media (max-width: 500px) {
+  .kam-login-page {
+    padding: 18px;
+  }
+
+  .kam-login-brand h2 {
+    font-size: 19px;
+  }
+
+  .kam-login-logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  .kam-portal-badge {
+    font-size: 9px;
+    padding: 7px 10px;
+  }
+
+  .kam-login-card {
+    padding: 24px 19px;
+  }
+
+  .kam-login-heading h1 {
+    font-size: 26px;
+  }
+}
